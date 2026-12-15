@@ -1,0 +1,40 @@
+{
+  "runs": {
+    "four-local": {
+      "devices": "4,5,6,7",
+      "world_size": 4,
+      "accumulation_steps": 8,
+      "throughput_tokens_s": 46265.80831001321,
+      "throughput_per_gpu_tokens_s": 11566.452077503303,
+      "mfu_estimate": 0.2290099025870873,
+      "step_cv_pct": 2.0455730781774992,
+      "allocated_gib": 19.785647869110107,
+      "reserved_gib": 27.015625
+    },
+    "four-split": {
+      "devices": "0,1,4,5",
+      "world_size": 4,
+      "accumulation_steps": 8,
+      "throughput_tokens_s": 44257.41200697464,
+      "throughput_per_gpu_tokens_s": 11064.35300174366,
+      "mfu_estimate": 0.2190685947721845,
+      "step_cv_pct": 2.358929904425099,
+      "allocated_gib": 19.785647869110107,
+      "reserved_gib": 27.015625
+    },
+    "eight": {
+      "devices": "0,1,2,3,4,5,6,7",
+      "world_size": 8,
+      "accumulation_steps": 4,
+      "throughput_tokens_s": 72890.99762319594,
+      "throughput_per_gpu_tokens_s": 9111.374702899493,
+      "mfu_estimate": 0.18040061197364765,
+      "step_cv_pct": 3.4498363705661887,
+      "allocated_gib": 17.653671264648438,
+      "reserved_gib": 19.6953125
+    }
+  },
+  "missing_arms": [],
+  "four_local_over_split": 1.0453798858081007,
+  "eight_over_four_local": 1.5754830680742757
+}

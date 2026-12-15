@@ -1,0 +1,33 @@
+{
+  "runs": {
+    "2T": {
+      "revision": "fdb68daa06eab54f8e31443385d9512cf411bdfe",
+      "timed_steps": 15,
+      "mean_step_seconds": 9.089637276142215,
+      "step_cv_pct": 0.6534420735493703,
+      "throughput_tokens_s": 28839.874687635285,
+      "mfu": 0.33746687330756336,
+      "allocated_gib": 75.5617322921753,
+      "reserved_gib": 85.2265625,
+      "initial_train_loss": 2.153357982635498,
+      "final_train_loss": 2.008376359939575
+    },
+    "3.9T": {
+      "revision": "c0371f4281bf2376207646c6b62ddc6c442c7577",
+      "timed_steps": 15,
+      "mean_step_seconds": 9.080063031769047,
+      "step_cv_pct": 0.5930586423800726,
+      "throughput_tokens_s": 28870.284169043607,
+      "mfu": 0.33782270677497334,
+      "allocated_gib": 75.5617322921753,
+      "reserved_gib": 85.2265625,
+      "initial_train_loss": 2.0485384464263916,
+      "final_train_loss": 1.926727294921875
+    }
+  },
+  "throughput_change_pct": 0.10544248800554712,
+  "mfu_change_percentage_points": 0.03558334674099717,
+  "parameters": 7298617344,
+  "optimizer_state": "Fresh AdamW for both arms",
+  "training_input": "Identical ordered WikiText-103 tokens, same OLMo 2 tokenizer for both arms"
+}

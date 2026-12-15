@@ -1,0 +1,29 @@
+{
+  "runs": {
+    "control": {
+      "timed_steps": 100,
+      "throughput_tokens_s": 38657.432392765244,
+      "mfu": 0.4719926717440905,
+      "step_cv_pct": 0.1673669381239981,
+      "allocated_gib": 72.11690521240234,
+      "reserved_gib": 89.8828125,
+      "initial_validation_nll": 1.9927668757736683,
+      "final_validation_nll": 1.867778477569421
+    },
+    "gqa": {
+      "timed_steps": 100,
+      "throughput_tokens_s": 48567.36225309622,
+      "mfu": 0.592989178290385,
+      "step_cv_pct": 0.050377630611507025,
+      "allocated_gib": 70.36928462982178,
+      "reserved_gib": 86.06640625,
+      "initial_validation_nll": 1.9927668757736683,
+      "final_validation_nll": 1.8679786746700604
+    }
+  },
+  "throughput_gain_pct": 25.635251093876633,
+  "max_timed_training_loss_abs_difference": 0.0008399486541748047,
+  "final_validation_nll_gqa_minus_control": 0.00020019710063934326,
+  "validation_attention": "Both runs use the common default evaluation path.",
+  "training_input": "Fixed repeated token pack used for throughput; validation is held out."
+}

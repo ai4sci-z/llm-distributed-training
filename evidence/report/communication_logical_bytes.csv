@@ -1,0 +1,189 @@
+run,rank,axis,operation,dtype,group_size,group_id,group_description,group_ranks,calls,input_bytes,output_bytes
+1.5b-ddp,0,dp,allreduce,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",85,6174857216,6174857216
+1.5b-ddp,0,dp,broadcast,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,256,256
+1.5b-ddp,1,dp,allreduce,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",85,6174857216,6174857216
+1.5b-ddp,1,dp,broadcast,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,256,256
+1.5b-ddp,2,dp,allreduce,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",85,6174857216,6174857216
+1.5b-ddp,2,dp,broadcast,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,256,256
+1.5b-ddp,3,dp,allreduce,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",85,6174857216,6174857216
+1.5b-ddp,3,dp,broadcast,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,256,256
+1.5b-ddp,4,dp,allreduce,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",85,6174857216,6174857216
+1.5b-ddp,4,dp,broadcast,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,256,256
+1.5b-ddp,5,dp,allreduce,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",85,6174857216,6174857216
+1.5b-ddp,5,dp,broadcast,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,256,256
+1.5b-ddp,6,dp,allreduce,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",85,6174857216,6174857216
+1.5b-ddp,6,dp,broadcast,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,256,256
+1.5b-ddp,7,dp,allreduce,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",85,6174857216,6174857216
+1.5b-ddp,7,dp,broadcast,Float,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,256,256
+1.5b-tp2-pp1,0,tp,allreduce,BFloat16,2,29,TENSOR_MODEL_PARALLEL_GROUP,"[0, 1]",912,5737807872,5737807872
+1.5b-tp2-pp1,0,tp,allreduce,Float,2,25,MODEL_PARALLEL_GROUP,"[0, 1]",1,4,4
+1.5b-tp2-pp1,0,tp,allreduce,Float,2,29,TENSOR_MODEL_PARALLEL_GROUP,"[0, 1]",24,196608,196608
+1.5b-tp2-pp1,0,dp,allreduce_coalesced,Float,4,9,DATA_PARALLEL_GROUP_WITH_CP,"[0, 2, 4, 6]",15,3087603712,3087603712
+1.5b-tp2-pp1,1,tp,allreduce,BFloat16,2,29,TENSOR_MODEL_PARALLEL_GROUP,"[0, 1]",912,5737807872,5737807872
+1.5b-tp2-pp1,1,tp,allreduce,Float,2,25,MODEL_PARALLEL_GROUP,"[0, 1]",1,4,4
+1.5b-tp2-pp1,1,tp,allreduce,Float,2,29,TENSOR_MODEL_PARALLEL_GROUP,"[0, 1]",24,196608,196608
+1.5b-tp2-pp1,1,dp,allreduce_coalesced,Float,4,11,DATA_PARALLEL_GROUP_WITH_CP,"[1, 3, 5, 7]",15,3087603712,3087603712
+1.5b-tp2-pp1,2,tp,allreduce,BFloat16,2,30,TENSOR_MODEL_PARALLEL_GROUP,"[2, 3]",912,5737807872,5737807872
+1.5b-tp2-pp1,2,tp,allreduce,Float,2,26,MODEL_PARALLEL_GROUP,"[2, 3]",1,4,4
+1.5b-tp2-pp1,2,tp,allreduce,Float,2,30,TENSOR_MODEL_PARALLEL_GROUP,"[2, 3]",24,196608,196608
+1.5b-tp2-pp1,2,dp,allreduce_coalesced,Float,4,9,DATA_PARALLEL_GROUP_WITH_CP,"[0, 2, 4, 6]",15,3087603712,3087603712
+1.5b-tp2-pp1,3,tp,allreduce,BFloat16,2,30,TENSOR_MODEL_PARALLEL_GROUP,"[2, 3]",912,5737807872,5737807872
+1.5b-tp2-pp1,3,tp,allreduce,Float,2,26,MODEL_PARALLEL_GROUP,"[2, 3]",1,4,4
+1.5b-tp2-pp1,3,tp,allreduce,Float,2,30,TENSOR_MODEL_PARALLEL_GROUP,"[2, 3]",24,196608,196608
+1.5b-tp2-pp1,3,dp,allreduce_coalesced,Float,4,11,DATA_PARALLEL_GROUP_WITH_CP,"[1, 3, 5, 7]",15,3087603712,3087603712
+1.5b-tp2-pp1,4,tp,allreduce,BFloat16,2,31,TENSOR_MODEL_PARALLEL_GROUP,"[4, 5]",912,5737807872,5737807872
+1.5b-tp2-pp1,4,tp,allreduce,Float,2,27,MODEL_PARALLEL_GROUP,"[4, 5]",1,4,4
+1.5b-tp2-pp1,4,tp,allreduce,Float,2,31,TENSOR_MODEL_PARALLEL_GROUP,"[4, 5]",24,196608,196608
+1.5b-tp2-pp1,4,dp,allreduce_coalesced,Float,4,9,DATA_PARALLEL_GROUP_WITH_CP,"[0, 2, 4, 6]",15,3087603712,3087603712
+1.5b-tp2-pp1,5,tp,allreduce,BFloat16,2,31,TENSOR_MODEL_PARALLEL_GROUP,"[4, 5]",912,5737807872,5737807872
+1.5b-tp2-pp1,5,tp,allreduce,Float,2,27,MODEL_PARALLEL_GROUP,"[4, 5]",1,4,4
+1.5b-tp2-pp1,5,tp,allreduce,Float,2,31,TENSOR_MODEL_PARALLEL_GROUP,"[4, 5]",24,196608,196608
+1.5b-tp2-pp1,5,dp,allreduce_coalesced,Float,4,11,DATA_PARALLEL_GROUP_WITH_CP,"[1, 3, 5, 7]",15,3087603712,3087603712
+1.5b-tp2-pp1,6,tp,allreduce,BFloat16,2,32,TENSOR_MODEL_PARALLEL_GROUP,"[6, 7]",912,5737807872,5737807872
+1.5b-tp2-pp1,6,tp,allreduce,Float,2,28,MODEL_PARALLEL_GROUP,"[6, 7]",1,4,4
+1.5b-tp2-pp1,6,tp,allreduce,Float,2,32,TENSOR_MODEL_PARALLEL_GROUP,"[6, 7]",24,196608,196608
+1.5b-tp2-pp1,6,dp,allreduce_coalesced,Float,4,9,DATA_PARALLEL_GROUP_WITH_CP,"[0, 2, 4, 6]",15,3087603712,3087603712
+1.5b-tp2-pp1,7,tp,allreduce,BFloat16,2,32,TENSOR_MODEL_PARALLEL_GROUP,"[6, 7]",912,5737807872,5737807872
+1.5b-tp2-pp1,7,tp,allreduce,Float,2,28,MODEL_PARALLEL_GROUP,"[6, 7]",1,4,4
+1.5b-tp2-pp1,7,tp,allreduce,Float,2,32,TENSOR_MODEL_PARALLEL_GROUP,"[6, 7]",24,196608,196608
+1.5b-tp2-pp1,7,dp,allreduce_coalesced,Float,4,11,DATA_PARALLEL_GROUP_WITH_CP,"[1, 3, 5, 7]",15,3087603712,3087603712
+1.5b-tp2-pp2,0,tp,allreduce,BFloat16,2,35,TENSOR_MODEL_PARALLEL_GROUP,"[0, 1]",912,5737807872,5737807872
+1.5b-tp2-pp2,0,pp,allreduce,Float,2,40,EMBEDDING_GROUP,"[0, 4]",1,466747392,466747392
+1.5b-tp2-pp2,0,unknown,allreduce,Float,4,33,MODEL_PARALLEL_GROUP,[],1,4,4
+1.5b-tp2-pp2,0,dp,allreduce_coalesced,Float,2,9,DATA_PARALLEL_GROUP_WITH_CP,"[0, 2]",8,1777172480,1777172480
+1.5b-tp2-pp2,0,pp,recv,BFloat16,2,39,PIPELINE_MODEL_PARALLEL_GROUP,"[0, 4]",16,100663296,100663296
+1.5b-tp2-pp2,0,pp,send,BFloat16,2,39,PIPELINE_MODEL_PARALLEL_GROUP,"[0, 4]",16,100663296,100663296
+1.5b-tp2-pp2,1,tp,allreduce,BFloat16,2,35,TENSOR_MODEL_PARALLEL_GROUP,"[0, 1]",912,5737807872,5737807872
+1.5b-tp2-pp2,1,pp,allreduce,Float,2,43,EMBEDDING_GROUP,"[1, 5]",1,466747392,466747392
+1.5b-tp2-pp2,1,unknown,allreduce,Float,4,33,MODEL_PARALLEL_GROUP,[],1,4,4
+1.5b-tp2-pp2,1,dp,allreduce_coalesced,Float,2,11,DATA_PARALLEL_GROUP_WITH_CP,"[1, 3]",8,1777172480,1777172480
+1.5b-tp2-pp2,1,pp,recv,BFloat16,2,42,PIPELINE_MODEL_PARALLEL_GROUP,"[1, 5]",16,100663296,100663296
+1.5b-tp2-pp2,1,pp,send,BFloat16,2,42,PIPELINE_MODEL_PARALLEL_GROUP,"[1, 5]",16,100663296,100663296
+1.5b-tp2-pp2,2,tp,allreduce,BFloat16,2,36,TENSOR_MODEL_PARALLEL_GROUP,"[2, 3]",912,5737807872,5737807872
+1.5b-tp2-pp2,2,pp,allreduce,Float,2,46,EMBEDDING_GROUP,"[2, 6]",1,466747392,466747392
+1.5b-tp2-pp2,2,unknown,allreduce,Float,4,34,MODEL_PARALLEL_GROUP,[],1,4,4
+1.5b-tp2-pp2,2,dp,allreduce_coalesced,Float,2,9,DATA_PARALLEL_GROUP_WITH_CP,"[0, 2]",8,1777172480,1777172480
+1.5b-tp2-pp2,2,pp,recv,BFloat16,2,45,PIPELINE_MODEL_PARALLEL_GROUP,"[2, 6]",16,100663296,100663296
+1.5b-tp2-pp2,2,pp,send,BFloat16,2,45,PIPELINE_MODEL_PARALLEL_GROUP,"[2, 6]",16,100663296,100663296
+1.5b-tp2-pp2,3,tp,allreduce,BFloat16,2,36,TENSOR_MODEL_PARALLEL_GROUP,"[2, 3]",912,5737807872,5737807872
+1.5b-tp2-pp2,3,pp,allreduce,Float,2,49,EMBEDDING_GROUP,"[3, 7]",1,466747392,466747392
+1.5b-tp2-pp2,3,unknown,allreduce,Float,4,34,MODEL_PARALLEL_GROUP,[],1,4,4
+1.5b-tp2-pp2,3,dp,allreduce_coalesced,Float,2,11,DATA_PARALLEL_GROUP_WITH_CP,"[1, 3]",8,1777172480,1777172480
+1.5b-tp2-pp2,3,pp,recv,BFloat16,2,48,PIPELINE_MODEL_PARALLEL_GROUP,"[3, 7]",16,100663296,100663296
+1.5b-tp2-pp2,3,pp,send,BFloat16,2,48,PIPELINE_MODEL_PARALLEL_GROUP,"[3, 7]",16,100663296,100663296
+1.5b-tp2-pp2,4,tp,allreduce,BFloat16,2,37,TENSOR_MODEL_PARALLEL_GROUP,"[4, 5]",912,5737807872,5737807872
+1.5b-tp2-pp2,4,pp,allreduce,Float,2,40,EMBEDDING_GROUP,"[0, 4]",1,466747392,466747392
+1.5b-tp2-pp2,4,tp,allreduce,Float,2,37,TENSOR_MODEL_PARALLEL_GROUP,"[4, 5]",48,393216,393216
+1.5b-tp2-pp2,4,unknown,allreduce,Float,4,33,MODEL_PARALLEL_GROUP,[],1,4,4
+1.5b-tp2-pp2,4,dp,allreduce_coalesced,Float,2,13,DATA_PARALLEL_GROUP_WITH_CP,"[4, 6]",1,1777178624,1777178624
+1.5b-tp2-pp2,4,pp,recv,BFloat16,2,39,PIPELINE_MODEL_PARALLEL_GROUP,"[0, 4]",16,100663296,100663296
+1.5b-tp2-pp2,4,pp,send,BFloat16,2,39,PIPELINE_MODEL_PARALLEL_GROUP,"[0, 4]",16,100663296,100663296
+1.5b-tp2-pp2,5,tp,allreduce,BFloat16,2,37,TENSOR_MODEL_PARALLEL_GROUP,"[4, 5]",912,5737807872,5737807872
+1.5b-tp2-pp2,5,pp,allreduce,Float,2,43,EMBEDDING_GROUP,"[1, 5]",1,466747392,466747392
+1.5b-tp2-pp2,5,tp,allreduce,Float,2,37,TENSOR_MODEL_PARALLEL_GROUP,"[4, 5]",48,393216,393216
+1.5b-tp2-pp2,5,unknown,allreduce,Float,4,33,MODEL_PARALLEL_GROUP,[],1,4,4
+1.5b-tp2-pp2,5,dp,allreduce_coalesced,Float,2,15,DATA_PARALLEL_GROUP_WITH_CP,"[5, 7]",1,1777178624,1777178624
+1.5b-tp2-pp2,5,pp,recv,BFloat16,2,42,PIPELINE_MODEL_PARALLEL_GROUP,"[1, 5]",16,100663296,100663296
+1.5b-tp2-pp2,5,pp,send,BFloat16,2,42,PIPELINE_MODEL_PARALLEL_GROUP,"[1, 5]",16,100663296,100663296
+1.5b-tp2-pp2,6,tp,allreduce,BFloat16,2,38,TENSOR_MODEL_PARALLEL_GROUP,"[6, 7]",912,5737807872,5737807872
+1.5b-tp2-pp2,6,pp,allreduce,Float,2,46,EMBEDDING_GROUP,"[2, 6]",1,466747392,466747392
+1.5b-tp2-pp2,6,tp,allreduce,Float,2,38,TENSOR_MODEL_PARALLEL_GROUP,"[6, 7]",48,393216,393216
+1.5b-tp2-pp2,6,unknown,allreduce,Float,4,34,MODEL_PARALLEL_GROUP,[],1,4,4
+1.5b-tp2-pp2,6,dp,allreduce_coalesced,Float,2,13,DATA_PARALLEL_GROUP_WITH_CP,"[4, 6]",1,1777178624,1777178624
+1.5b-tp2-pp2,6,pp,recv,BFloat16,2,45,PIPELINE_MODEL_PARALLEL_GROUP,"[2, 6]",16,100663296,100663296
+1.5b-tp2-pp2,6,pp,send,BFloat16,2,45,PIPELINE_MODEL_PARALLEL_GROUP,"[2, 6]",16,100663296,100663296
+1.5b-tp2-pp2,7,tp,allreduce,BFloat16,2,38,TENSOR_MODEL_PARALLEL_GROUP,"[6, 7]",912,5737807872,5737807872
+1.5b-tp2-pp2,7,pp,allreduce,Float,2,49,EMBEDDING_GROUP,"[3, 7]",1,466747392,466747392
+1.5b-tp2-pp2,7,tp,allreduce,Float,2,38,TENSOR_MODEL_PARALLEL_GROUP,"[6, 7]",48,393216,393216
+1.5b-tp2-pp2,7,unknown,allreduce,Float,4,34,MODEL_PARALLEL_GROUP,[],1,4,4
+1.5b-tp2-pp2,7,dp,allreduce_coalesced,Float,2,15,DATA_PARALLEL_GROUP_WITH_CP,"[5, 7]",1,1777178624,1777178624
+1.5b-tp2-pp2,7,pp,recv,BFloat16,2,48,PIPELINE_MODEL_PARALLEL_GROUP,"[3, 7]",16,100663296,100663296
+1.5b-tp2-pp2,7,pp,send,BFloat16,2,48,PIPELINE_MODEL_PARALLEL_GROUP,"[3, 7]",16,100663296,100663296
+7b-zero1,0,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero1,0,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",146,15231233024,15231233024
+7b-zero1,0,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero1,0,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero1,1,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero1,1,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",146,15231233024,15231233024
+7b-zero1,1,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero1,1,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero1,2,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero1,2,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",146,15231233024,15231233024
+7b-zero1,2,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero1,2,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero1,3,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero1,3,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",146,15231233024,15231233024
+7b-zero1,3,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero1,3,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero1,4,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero1,4,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",146,15231233024,15231233024
+7b-zero1,4,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero1,4,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero1,5,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero1,5,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",146,15231233024,15231233024
+7b-zero1,5,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero1,5,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero1,6,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero1,6,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",146,15231233024,15231233024
+7b-zero1,6,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero1,6,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero1,7,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero1,7,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",146,15231233024,15231233024
+7b-zero1,7,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero1,7,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero2,0,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero2,0,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",584,60924932096,60924932096
+7b-zero2,0,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero2,0,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero2,1,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero2,1,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",584,60924932096,60924932096
+7b-zero2,1,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero2,1,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero2,2,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero2,2,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",584,60924932096,60924932096
+7b-zero2,2,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero2,2,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero2,3,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero2,3,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",584,60924932096,60924932096
+7b-zero2,3,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero2,3,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero2,4,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero2,4,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",584,60924932096,60924932096
+7b-zero2,4,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero2,4,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero2,5,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero2,5,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",584,60924932096,60924932096
+7b-zero2,5,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero2,5,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero2,6,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero2,6,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",584,60924932096,60924932096
+7b-zero2,6,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero2,6,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero2,7,dp,_allgather_base,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1903904128,15231233024
+7b-zero2,7,dp,allreduce,BFloat16,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",584,60924932096,60924932096
+7b-zero2,7,dp,allreduce,Byte,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,1,1
+7b-zero2,7,dp,allreduce,Float,8,1,undefined,"[0, 1, 2, 3, 4, 5, 6, 7]",1,4,4
+7b-zero3,0,dp,_allgather_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1021,14232405376,113859243008
+7b-zero3,0,dp,_reduce_scatter_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",572,60924932096,7615616512
+7b-zero3,0,dp,allreduce,Double,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,8,8
+7b-zero3,1,dp,_allgather_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1021,14232405376,113859243008
+7b-zero3,1,dp,_reduce_scatter_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",572,60924932096,7615616512
+7b-zero3,1,dp,allreduce,Double,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,8,8
+7b-zero3,2,dp,_allgather_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1021,14232405376,113859243008
+7b-zero3,2,dp,_reduce_scatter_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",572,60924932096,7615616512
+7b-zero3,2,dp,allreduce,Double,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,8,8
+7b-zero3,3,dp,_allgather_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1021,14232405376,113859243008
+7b-zero3,3,dp,_reduce_scatter_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",572,60924932096,7615616512
+7b-zero3,3,dp,allreduce,Double,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,8,8
+7b-zero3,4,dp,_allgather_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1021,14232405376,113859243008
+7b-zero3,4,dp,_reduce_scatter_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",572,60924932096,7615616512
+7b-zero3,4,dp,allreduce,Double,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,8,8
+7b-zero3,5,dp,_allgather_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1021,14232405376,113859243008
+7b-zero3,5,dp,_reduce_scatter_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",572,60924932096,7615616512
+7b-zero3,5,dp,allreduce,Double,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,8,8
+7b-zero3,6,dp,_allgather_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1021,14232405376,113859243008
+7b-zero3,6,dp,_reduce_scatter_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",572,60924932096,7615616512
+7b-zero3,6,dp,allreduce,Double,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,8,8
+7b-zero3,7,dp,_allgather_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1021,14232405376,113859243008
+7b-zero3,7,dp,_reduce_scatter_base,BFloat16,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",572,60924932096,7615616512
+7b-zero3,7,dp,allreduce,Double,8,0,default_pg,"[0, 1, 2, 3, 4, 5, 6, 7]",1,8,8

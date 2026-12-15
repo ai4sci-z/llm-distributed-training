@@ -1,0 +1,16 @@
+{
+  "starting_optimizer_step": 0,
+  "starting_training_tokens": 0,
+  "initial": {
+    "tokens": 196608,
+    "nll": 1.9927668757736683,
+    "perplexity": 7.335802963698014
+  },
+  "ending_optimizer_step": 120,
+  "ending_training_tokens": 125829120,
+  "final": {
+    "tokens": 196608,
+    "nll": 1.8679786746700604,
+    "perplexity": 6.475194687298697
+  }
+}

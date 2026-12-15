@@ -1,0 +1,79 @@
+{
+  "order": [
+    "auto-1",
+    "min-ctas4-1",
+    "min-ctas4-2",
+    "auto-2"
+  ],
+  "global_batch": 512,
+  "sequence_length": 2048,
+  "warmup_steps": 3,
+  "timed_steps_per_run": 7,
+  "runs": {
+    "auto-1": {
+      "min_ctas": null,
+      "coll_channels_reported": [
+        2
+      ],
+      "transports_reported": [
+        "SHM/direct/direct"
+      ],
+      "tokens_per_second": 48569.36652201948,
+      "mfu_estimate": 0.5930136496581255,
+      "mean_step_seconds": 21.589245960715093,
+      "step_cv_pct": 0.03530215502667305,
+      "peak_allocated_gib": 70.36879634857178,
+      "max_training_loss_abs_diff_vs_auto_1": 0.0
+    },
+    "min-ctas4-1": {
+      "min_ctas": 4,
+      "coll_channels_reported": [
+        4
+      ],
+      "transports_reported": [
+        "SHM/direct/direct"
+      ],
+      "tokens_per_second": 49489.31283493514,
+      "mfu_estimate": 0.6042458472257903,
+      "mean_step_seconds": 21.18792805827356,
+      "step_cv_pct": 0.01755515877777619,
+      "peak_allocated_gib": 70.36879634857178,
+      "max_training_loss_abs_diff_vs_auto_1": 7.092952728271484e-05
+    },
+    "min-ctas4-2": {
+      "min_ctas": 4,
+      "coll_channels_reported": [
+        4
+      ],
+      "transports_reported": [
+        "SHM/direct/direct"
+      ],
+      "tokens_per_second": 49471.026510058735,
+      "mfu_estimate": 0.6040225780948479,
+      "mean_step_seconds": 21.19575990174365,
+      "step_cv_pct": 0.02891544133489926,
+      "peak_allocated_gib": 70.36879634857178,
+      "max_training_loss_abs_diff_vs_auto_1": 8.165836334228516e-05
+    },
+    "auto-2": {
+      "min_ctas": null,
+      "coll_channels_reported": [
+        2
+      ],
+      "transports_reported": [
+        "SHM/direct/direct"
+      ],
+      "tokens_per_second": 48525.23125386377,
+      "mfu_estimate": 0.5924747746774154,
+      "mean_step_seconds": 21.608882078568318,
+      "step_cv_pct": 0.023652268555401736,
+      "peak_allocated_gib": 70.36879634857178,
+      "max_training_loss_abs_diff_vs_auto_1": 7.903575897216797e-05
+    }
+  },
+  "min_ctas_4_throughput_gain_pct": 1.9215709337580211,
+  "min_ctas_4_mfu_gain_percentage_points": 1.139000049254868,
+  "auto_last_minus_first_pct": -0.09087058637197165,
+  "all_min_ctas_4_runs_faster_than_auto": true,
+  "min_ctas_4_channel_count_changed_in_all_runs": true
+}

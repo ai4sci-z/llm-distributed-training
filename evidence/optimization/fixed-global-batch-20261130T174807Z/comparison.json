@@ -1,0 +1,68 @@
+{
+  "global_batch": 512,
+  "sequence_length": 2048,
+  "warmup_steps": 5,
+  "bf16_tflops_per_gpu": 467.80416,
+  "runs": {
+    "overlap-off-micro1": {
+      "overlap_comm": false,
+      "micro_batch": 1,
+      "accumulation_steps": 64,
+      "timed_steps": 25,
+      "tokens_per_second": 45331.196543916296,
+      "mfu_estimate": 0.5534768153438925,
+      "mean_step_seconds": 23.13144324315712,
+      "step_cv_pct": 0.016835628272571755,
+      "peak_allocated_gib": 54.74156427383423,
+      "peak_reserved_gib": 70.4921875,
+      "final_measured_loss": 1.8931264877319336
+    },
+    "overlap-on-micro1": {
+      "overlap_comm": true,
+      "micro_batch": 1,
+      "accumulation_steps": 64,
+      "timed_steps": 25,
+      "tokens_per_second": 45426.38378172555,
+      "mfu_estimate": 0.5546390156223034,
+      "mean_step_seconds": 23.082973213065415,
+      "step_cv_pct": 0.023524740997103367,
+      "peak_allocated_gib": 54.7896842956543,
+      "peak_reserved_gib": 69.55859375,
+      "final_measured_loss": 1.8931255340576172
+    },
+    "overlap-on-micro2": {
+      "overlap_comm": true,
+      "micro_batch": 2,
+      "accumulation_steps": 32,
+      "timed_steps": 25,
+      "tokens_per_second": 48549.82507339519,
+      "mfu_estimate": 0.5927750559395304,
+      "mean_step_seconds": 21.597935696262866,
+      "step_cv_pct": 0.022239791416437088,
+      "peak_allocated_gib": 70.36879634857178,
+      "peak_reserved_gib": 86.06640625,
+      "final_measured_loss": 1.893029808998108
+    }
+  },
+  "overlap_effect": {
+    "from": "overlap-off-micro1",
+    "to": "overlap-on-micro1",
+    "throughput_gain_pct": 0.20998174561095428,
+    "mfu_gain_percentage_points": 0.11622002784109631,
+    "max_measured_training_loss_abs_difference": 0.0001379251480102539
+  },
+  "micro_batch_and_accumulation_effect": {
+    "from": "overlap-on-micro1",
+    "to": "overlap-on-micro2",
+    "throughput_gain_pct": 6.875830809420869,
+    "mfu_gain_percentage_points": 3.813604031722695,
+    "max_measured_training_loss_abs_difference": 0.00016260147094726562
+  },
+  "combined_effect": {
+    "from": "overlap-off-micro1",
+    "to": "overlap-on-micro2",
+    "throughput_gain_pct": 7.100250544590692,
+    "mfu_gain_percentage_points": 3.929824059563791,
+    "max_measured_training_loss_abs_difference": 0.00017952919006347656
+  }
+}

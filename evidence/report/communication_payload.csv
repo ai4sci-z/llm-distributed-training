@@ -1,0 +1,5 @@
+trace,operation,dtype,group,rank,calls,input_bytes,output_bytes
+evidence/faults/20261128T182940Z/torch-profiler/torch-profiler.json,_allgather_base,BFloat16,8,0,2,771857152,6174857216
+evidence/faults/20261128T182940Z/torch-profiler/torch-profiler.json,allreduce,BFloat16,8,0,172,6174857216,6174857216
+evidence/faults/20261128T182940Z/torch-profiler/torch-profiler.json,allreduce,Byte,8,0,2,2,2
+evidence/faults/20261128T182940Z/torch-profiler/torch-profiler.json,allreduce,Float,8,0,2,8,8

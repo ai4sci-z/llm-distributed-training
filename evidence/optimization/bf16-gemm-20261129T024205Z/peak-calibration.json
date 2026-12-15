@@ -1,0 +1,28 @@
+{
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "cuda_capability": "12.0",
+  "ncu_version": "2025.3.1.0",
+  "ncu_chip": "gb202",
+  "sm_count": 188,
+  "max_sm_clock_khz": 2430000,
+  "dense_bf16_fp32_peak_flops_per_sm_cycle": 1024,
+  "dense_bf16_fp32_theoretical_peak_tflops_per_gpu": 467.80416,
+  "dense_bf16_fp32_theoretical_peak_tflops_4_gpus": 1871.21664,
+  "dense_bf16_fp32_theoretical_peak_tflops_8_gpus": 3742.43328,
+  "unprofiled_cublas_gemm_best": {
+    "m_n_k": 16384,
+    "trial": 1,
+    "tflops_per_second": 406.495
+  },
+  "profiled_cublas_kernel": {
+    "m_n_k": 8192,
+    "name": "void Kernel2<cutlass_80_tensorop_s16816gemm_bf16_256x128_32x3_nn_align8>(Params)",
+    "dense_bf16_fp32_flops": 1099511627776,
+    "sparse_bf16_fp32_flops": 0,
+    "elapsed_ns": 2739936,
+    "average_sm_clock_hz": 2176952801.48,
+    "dense_bf16_fp32_flops_per_sm_cycle": 980.51,
+    "dense_bf16_fp32_percent_of_peak_at_kernel_clock": 95.75,
+    "dense_bf16_fp32_tflops_per_second": 401.290989
+  }
+}

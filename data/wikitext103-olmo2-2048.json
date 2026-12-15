@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "Salesforce/wikitext",
+    "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "license": [
+      "CC-BY-SA-3.0",
+      "GFDL"
+    ],
+    "config": "wikitext-103-raw-v1",
+    "split": "train",
+    "files": [
+      [
+        "wikitext-103-raw-v1/train-00000-of-00002.parquet",
+        156987808,
+        "sha256:74da360f23826045b3e6ac6375411fdb15f003030aa74f2596ed08b857cb9212"
+      ]
+    ]
+  },
+  "tokenizer_models": {
+    "OLMo-2-1124-7B-stage1-2T": "fdb68daa06eab54f8e31443385d9512cf411bdfe",
+    "OLMo-2-1124-7B-stage1-3.9T": "c0371f4281bf2376207646c6b62ddc6c442c7577"
+  },
+  "packing": "Parquet train row order, tokenize each line with a trailing newline, no special tokens, fixed contiguous windows with one-token overlap for shifted targets",
+  "rows_consumed": 79381,
+  "workload": {
+    "sequence_length": 2048,
+    "sequences": 2560,
+    "global_batch_sequences": 128,
+    "warmup_steps": 5,
+    "measured_steps": 15
+  },
+  "stored_token_ids": 5242881,
+  "training_tokens": 5242880,
+  "dtype": "uint32",
+  "sha256": "6ceef600431c741bb0db526d96166339230972d552f2a37fffa0765cac18d073",
+  "tokenizer_sha256": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca"
+}

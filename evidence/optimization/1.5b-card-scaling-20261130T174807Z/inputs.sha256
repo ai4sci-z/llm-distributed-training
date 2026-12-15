@@ -1,0 +1,5 @@
+b7e72512afa49277d460d10740b47ee9970b7ef7f506ca81c46ccb95e3af682a  scripts/run_1_5b_card_scaling.sh
+ff3b6fa7158a368aac9ae5af2dbf0671fa9538d5497bc12d437a120973133c58  scripts/train_deepspeed.py
+cab6f516dd4d28aca9813b6de4ce12293c68c0d5226e8a5b5e2f16823a9a61d7  data/wikitext103-qwen25-2048.npy
+0e8c8aa86468aba09c9d32157ff4bc2301c7e6c50e4398960425b2ea71e66f77  assets/models/Qwen2.5-1.5B/config.json
+a961db72e75d52b18e6b0c9d379e51a26973b233385e0e127fdda7d648aec796  assets/models/Qwen2.5-1.5B/model.safetensors

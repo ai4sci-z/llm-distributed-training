@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "checkpoint_step": 2,
+  "ending_optimizer_step": 5,
+  "steps_compared": 5,
+  "atol": 0.0,
+  "max_absolute_loss_difference": 0.0,
+  "absolute_loss_difference_by_step": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0
+  }
+}

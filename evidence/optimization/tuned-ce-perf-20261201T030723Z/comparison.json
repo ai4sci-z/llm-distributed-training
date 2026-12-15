@@ -1,0 +1,27 @@
+{
+  "runs": {
+    "torch-ce": {
+      "tokens_s": 49678.92993237422,
+      "mfu": 0.6065610004806501,
+      "allocated_gib": 70.46299362182617,
+      "reserved_gib": 86.0625,
+      "initial_validation_nll": 1.9927668757736683,
+      "validation_nll": 1.8680996832748253,
+      "test_nll": 1.8170576772342126
+    },
+    "liger-ce": {
+      "tokens_s": 50736.32789569313,
+      "mfu": 0.61947143086653,
+      "allocated_gib": 65.70762252807617,
+      "reserved_gib": 80.078125,
+      "initial_validation_nll": 1.9927668757736683,
+      "validation_nll": 1.8684815876185894,
+      "test_nll": 1.8175844065845013
+    }
+  },
+  "measured_steps": 100,
+  "throughput_gain_pct": 2.1284636459728556,
+  "max_timed_loss_delta": 0.0016232728958129883,
+  "validation_nll_delta": 0.00038190434376406124,
+  "test_nll_delta": 0.000526729350288635
+}

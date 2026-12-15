@@ -1,0 +1,7 @@
+{
+  "ending_optimizer_step": 512,
+  "ending_training_tokens": 33554432,
+  "tokens": 196608,
+  "nll": 1.803323132917285,
+  "perplexity": 6.0697846878432955
+}

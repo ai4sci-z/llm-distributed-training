@@ -1,0 +1,4 @@
+{
+  "aten::_scaled_dot_product_flash_attention": 56,
+  "aten::_scaled_dot_product_flash_attention_backward": 56
+}

@@ -1,0 +1,15 @@
+{
+  "source": "data/wikitext103-qwen25-2048-large.npy",
+  "source_sha256": "f3531665dce50db2272bfd5a90abff4a56b6e69cd37ef2969b227acb03470585",
+  "training_tokens": 125829120,
+  "sequences": 61440,
+  "repeat_offsets_tokens": [
+    0,
+    33554432,
+    67108864,
+    100663296
+  ],
+  "packing": "Repeat the input-token prefix in sequence order. Labels crossing repetition boundaries follow the repeated stream.",
+  "purpose": "throughput benchmark",
+  "sha256": "c982b7b708c239ff9ac37b25bd65adf486c98823cf1af8a7b8c7a191b9bc1c93"
+}

@@ -1,0 +1,247 @@
+{
+  "configuration": {
+    "model": "Qwen2.5-7B",
+    "framework": "megatron-core",
+    "world_size": 8,
+    "dp": 2,
+    "tp": 2,
+    "pp": 2,
+    "global_batch": 32,
+    "sequence_length": 2048,
+    "warmup_steps": 5,
+    "measured_steps": 15,
+    "dense_bf16_tflops_per_gpu": 467.80416
+  },
+  "runs": {
+    "micro4-recompute-off-default": {
+      "micro_batch": 4,
+      "recompute": false,
+      "allocator": "default",
+      "started": "yes",
+      "exit_code": 1,
+      "last_reported_step": 1,
+      "events": {
+        "allocator_warning": {
+          "count": 12,
+          "first_line": 119,
+          "first_message": "[rank3]:[W1201 05:33:22.965181819 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 3 while trying to allocate 1090519040 bytes (free: 1037565952, total: 101973819392)."
+        },
+        "expandable_segments_unavailable": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        },
+        "oom_exception": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        },
+        "nccl_watchdog": {
+          "count": 16,
+          "first_line": 132,
+          "first_message": "[rank6]:[E1201 05:38:23.725220997 ProcessGroupNCCL.cpp:730] [Rank 1] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=7, OpType=COALESCED, NumelIn=0, NumelOut=0, Timeout(ms)=300000) ran for 300031 milliseconds before timing out."
+        }
+      },
+      "allocator_warning_precedes_watchdog_in_log": true,
+      "outcome": "nccl_watchdog",
+      "allocator_setting_unavailable": false
+    },
+    "micro4-recompute-off-expandable": {
+      "micro_batch": 4,
+      "recompute": false,
+      "allocator": "expandable",
+      "started": "yes",
+      "exit_code": 1,
+      "last_reported_step": 1,
+      "events": {
+        "allocator_warning": {
+          "count": 12,
+          "first_line": 120,
+          "first_message": "[rank3]:[W1201 05:40:00.811579686 CUDACachingAllocator.cpp:508] expandable_segments: memory mapping failed with OOM on device 3 while trying to map 20971520 bytes (free: 14155776, total: 101973819392)."
+        },
+        "expandable_segments_unavailable": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        },
+        "oom_exception": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        },
+        "nccl_watchdog": {
+          "count": 16,
+          "first_line": 132,
+          "first_message": "[rank7]:[E1201 05:45:01.469321715 ProcessGroupNCCL.cpp:730] [Rank 1] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=7, OpType=COALESCED, NumelIn=0, NumelOut=0, Timeout(ms)=300000) ran for 300008 milliseconds before timing out."
+        }
+      },
+      "allocator_warning_precedes_watchdog_in_log": true,
+      "outcome": "nccl_watchdog",
+      "allocator_setting_unavailable": false
+    },
+    "micro8-recompute-on-default": {
+      "micro_batch": 8,
+      "recompute": true,
+      "allocator": "default",
+      "started": "yes",
+      "exit_code": 1,
+      "last_reported_step": 1,
+      "events": {
+        "allocator_warning": {
+          "count": 8,
+          "first_line": 136,
+          "first_message": "[rank1]:[W1201 05:46:35.866727713 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 1 while trying to allocate 939524096 bytes (free: 565706752, total: 101973819392)."
+        },
+        "expandable_segments_unavailable": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        },
+        "oom_exception": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        },
+        "nccl_watchdog": {
+          "count": 14,
+          "first_line": 144,
+          "first_message": "[rank6]:[E1201 05:51:36.375180331 ProcessGroupNCCL.cpp:730] [Rank 1] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=5, OpType=COALESCED, NumelIn=0, NumelOut=0, Timeout(ms)=300000) ran for 300026 milliseconds before timing out."
+        }
+      },
+      "allocator_warning_precedes_watchdog_in_log": true,
+      "outcome": "nccl_watchdog",
+      "allocator_setting_unavailable": false
+    },
+    "micro8-recompute-on-expandable": {
+      "micro_batch": 8,
+      "recompute": true,
+      "allocator": "expandable",
+      "started": "yes",
+      "exit_code": 1,
+      "last_reported_step": 1,
+      "events": {
+        "allocator_warning": {
+          "count": 8,
+          "first_line": 136,
+          "first_message": "[rank2]:[W1201 05:53:13.770415526 CUDACachingAllocator.cpp:508] expandable_segments: memory mapping failed with OOM on device 2 while trying to map 20971520 bytes (free: 12058624, total: 101973819392)."
+        },
+        "expandable_segments_unavailable": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        },
+        "oom_exception": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        },
+        "nccl_watchdog": {
+          "count": 16,
+          "first_line": 144,
+          "first_message": "[rank6]:[E1201 05:58:14.280097895 ProcessGroupNCCL.cpp:730] [Rank 1] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=5, OpType=COALESCED, NumelIn=0, NumelOut=0, Timeout(ms)=300000) ran for 300008 milliseconds before timing out."
+        }
+      },
+      "allocator_warning_precedes_watchdog_in_log": true,
+      "outcome": "nccl_watchdog",
+      "allocator_setting_unavailable": false
+    },
+    "micro4-recompute-on-default": {
+      "micro_batch": 4,
+      "recompute": true,
+      "allocator": "default",
+      "started": "yes",
+      "exit_code": 0,
+      "last_reported_step": 20,
+      "events": {
+        "allocator_warning": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        },
+        "expandable_segments_unavailable": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        },
+        "oom_exception": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        },
+        "nccl_watchdog": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        }
+      },
+      "allocator_warning_precedes_watchdog_in_log": null,
+      "outcome": "completed",
+      "throughput_tokens_s": 17962.67005325336,
+      "mfu_pct": 21.931742760233934,
+      "allocated_gib": 64.3559799194336,
+      "reserved_gib": 67.3046875,
+      "step_cv_pct": 0.09645638248591668,
+      "initial_loss": 2.040226459503174,
+      "final_loss": 1.8881869316101074,
+      "allocator_setting_unavailable": false
+    },
+    "micro4-recompute-on-expandable": {
+      "micro_batch": 4,
+      "recompute": true,
+      "allocator": "expandable",
+      "started": "yes",
+      "exit_code": 0,
+      "last_reported_step": 20,
+      "events": {
+        "allocator_warning": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        },
+        "expandable_segments_unavailable": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        },
+        "oom_exception": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        },
+        "nccl_watchdog": {
+          "count": 0,
+          "first_line": null,
+          "first_message": null
+        }
+      },
+      "allocator_warning_precedes_watchdog_in_log": null,
+      "outcome": "completed",
+      "throughput_tokens_s": 17943.862710786587,
+      "mfu_pct": 21.908779704309506,
+      "allocated_gib": 64.32278251647949,
+      "reserved_gib": 65.7265625,
+      "step_cv_pct": 0.17986241577828502,
+      "initial_loss": 2.040226459503174,
+      "final_loss": 1.8881869316101074,
+      "allocator_setting_unavailable": false
+    }
+  },
+  "allocator_pairs": {
+    "micro4-recompute-off": {
+      "default_outcome": "nccl_watchdog",
+      "expandable_outcome": "nccl_watchdog"
+    },
+    "micro8-recompute-on": {
+      "default_outcome": "nccl_watchdog",
+      "expandable_outcome": "nccl_watchdog"
+    },
+    "micro4-recompute-on": {
+      "default_outcome": "completed",
+      "expandable_outcome": "completed",
+      "throughput_change_pct": -0.10470237671246219,
+      "allocated_change_gib": -0.03319740295410156,
+      "reserved_change_gib": -1.578125,
+      "max_loss_abs_delta": 0.0
+    }
+  }
+}

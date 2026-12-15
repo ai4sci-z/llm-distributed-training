@@ -1,0 +1,9 @@
+index, pci.bus_id, name, memory.total [MiB], driver_version
+0, 00000000:DB:00.0, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.173.02
+1, 00000000:E0:00.0, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.173.02
+2, 00000000:E5:00.0, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.173.02
+3, 00000000:EA:00.0, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.173.02
+4, 00000000:EF:00.0, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.173.02
+5, 00000000:F4:00.0, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.173.02
+6, 00000000:F9:00.0, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.173.02
+7, 00000000:FE:00.0, NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.173.02

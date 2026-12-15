@@ -1,0 +1,6 @@
+label	global_batch	learning_rate
+gb32-fixed	32	1e-5
+gb128-fixed	128	1e-5
+gb512-fixed	512	1e-5
+gb128-scaled	128	2e-5
+gb512-scaled	512	4e-5

@@ -1,0 +1,14 @@
+/.prep-venv/
+/.train-venv/
+/.mcore-venv/
+/assets/
+/runs/
+/evidence/.gpu.lock
+/data/*.lock
+__pycache__/
+.DS_Store
+*.npy
+*.nsys-rep
+*.sqlite
+*.pt
+*.safetensors

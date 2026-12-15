@@ -1,0 +1,33 @@
+{
+  "cross_entropy": "liger",
+  "timed_steps": 10,
+  "runs": {
+    "zero1": {
+      "exit_code": 0,
+      "throughput_tokens_s": 50750.011624093255,
+      "mfu_pct": 61.96385040301424,
+      "step_cv_pct": 0.01177743626091064,
+      "allocated_gib": 65.70762252807617,
+      "reserved_gib": 80.078125,
+      "initial_nll": 1.9927668757736683,
+      "final_nll": 1.871284369379282,
+      "validation_tokens": 196608
+    },
+    "fsdp2": {
+      "exit_code": 0,
+      "throughput_tokens_s": 52155.331864369335,
+      "mfu_pct": 63.679693421569425,
+      "step_cv_pct": 0.017785014277996294,
+      "allocated_gib": 65.51460933685303,
+      "reserved_gib": 77.240234375,
+      "initial_nll": 1.9927668757736683,
+      "final_nll": 1.8711860068142414,
+      "validation_tokens": 196608
+    }
+  },
+  "throughput_gain_pct": 2.769103287473751,
+  "mfu_gain_percentage_points": 1.7158430185551836,
+  "initial_nll_delta": 0.0,
+  "final_nll_delta": -9.836256504058838e-05,
+  "max_timed_loss_abs_delta": 6.842613220214844e-05
+}

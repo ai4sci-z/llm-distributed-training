@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "accumulation_steps": 4,
+  "checkpoint_step": 2,
+  "recorded_next_sequence": 64,
+  "corrupt_next_sequence": 96,
+  "negative_control_exit_status": 1,
+  "negative_control_error": "ValueError: Invalid checkpoint data cursor",
+  "resume_state_verified": true
+}

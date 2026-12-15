@@ -1,0 +1,34 @@
+{
+  "source": {
+    "id": "HuggingFaceFW/fineweb",
+    "revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+    "license": "odc-by",
+    "config": "sample-10BT",
+    "split": "train",
+    "files": [
+      [
+        "sample/10BT/000_00000.parquet",
+        2147292183,
+        "sha256:6b552ea48424648dc86d00df276f93fdfc55e9ad342ce3e4affc23a3a370792b"
+      ]
+    ]
+  },
+  "tokenizer_models": {
+    "Qwen/Qwen2.5-1.5B": "8faed761d45a263340a0528343f099c05c9a4323",
+    "Qwen/Qwen2.5-7B": "d149729398750b98c0af14eb82c78cfe92750796"
+  },
+  "tokenizer_git_blob": "443909a61d429dff23010e5bddd28ff530edda00",
+  "packing": "Parquet train row order, tokenize each line with a trailing newline, no special tokens, fixed contiguous windows with one-token overlap for shifted targets",
+  "rows_consumed": 183548,
+  "workload": {
+    "sequence_length": 2048,
+    "sequences": 61440,
+    "global_batch_sequences": 512,
+    "warmup_steps": 20,
+    "measured_steps": 100
+  },
+  "stored_token_ids": 125829121,
+  "training_tokens": 125829120,
+  "dtype": "uint32",
+  "sha256": "c2710dbbf895ca52cc3b05b934e243a242e17aa5986e6f482171de930ea63cf5"
+}

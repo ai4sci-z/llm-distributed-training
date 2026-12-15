@@ -1,0 +1,134 @@
+{
+  "model": "Qwen2.5-7B",
+  "parallelism": "DP2/TP2/PP2",
+  "global_batch": 32,
+  "sequence_length": 2048,
+  "warmup_steps": 5,
+  "timed_steps": 15,
+  "dense_bf16_tflops_per_gpu": 467.80416,
+  "runs": {
+    "micro1-recompute-off": {
+      "micro_batch": 1,
+      "recompute": false,
+      "status": "pass",
+      "exit_code": 0,
+      "accumulation_steps": 16,
+      "throughput_tokens_s": 19868.735405501593,
+      "mfu_pct": 24.25897667733923,
+      "allocated_gib": 49.13943862915039,
+      "reserved_gib": 50.400390625,
+      "mean_step_seconds": 3.2984484750777483,
+      "step_cv_pct": 0.1036147691303048,
+      "initial_loss": 2.0414366722106934,
+      "final_loss": 1.8871774673461914
+    },
+    "micro1-recompute-on": {
+      "micro_batch": 1,
+      "recompute": true,
+      "status": "pass",
+      "exit_code": 0,
+      "accumulation_steps": 16,
+      "throughput_tokens_s": 18231.555643155054,
+      "mfu_pct": 22.260041925790873,
+      "allocated_gib": 40.19461441040039,
+      "reserved_gib": 41.546875,
+      "mean_step_seconds": 3.594646627129987,
+      "step_cv_pct": 0.10857157203476624,
+      "initial_loss": 2.0414366722106934,
+      "final_loss": 1.8871774673461914
+    },
+    "micro2-recompute-off": {
+      "micro_batch": 2,
+      "recompute": false,
+      "status": "pass",
+      "exit_code": 0,
+      "accumulation_steps": 8,
+      "throughput_tokens_s": 20128.63404629214,
+      "mfu_pct": 24.576303116930564,
+      "allocated_gib": 66.09646606445312,
+      "reserved_gib": 68.115234375,
+      "mean_step_seconds": 3.2558592823178816,
+      "step_cv_pct": 0.08922624095616093,
+      "initial_loss": 2.0400819778442383,
+      "final_loss": 1.8863106966018677
+    },
+    "micro2-recompute-on": {
+      "micro_batch": 2,
+      "recompute": true,
+      "status": "pass",
+      "exit_code": 0,
+      "accumulation_steps": 8,
+      "throughput_tokens_s": 18351.46347624383,
+      "mfu_pct": 22.406444868251185,
+      "allocated_gib": 48.215118408203125,
+      "reserved_gib": 49.513671875,
+      "mean_step_seconds": 3.571159329327444,
+      "step_cv_pct": 0.09482849576597242,
+      "initial_loss": 2.0400819778442383,
+      "final_loss": 1.8863106966018677
+    },
+    "micro4-recompute-off": {
+      "micro_batch": 4,
+      "recompute": false,
+      "status": "timeout",
+      "exit_code": 124
+    },
+    "micro4-recompute-on": {
+      "micro_batch": 4,
+      "recompute": true,
+      "status": "pass",
+      "exit_code": 0,
+      "accumulation_steps": 4,
+      "throughput_tokens_s": 17954.833752802042,
+      "mfu_pct": 21.922174932890854,
+      "allocated_gib": 64.3559799194336,
+      "reserved_gib": 67.3046875,
+      "mean_step_seconds": 3.650047719866658,
+      "step_cv_pct": 0.05673502432719689,
+      "initial_loss": 2.040226459503174,
+      "final_loss": 1.8881869316101074
+    },
+    "micro8-recompute-off": {
+      "micro_batch": 8,
+      "recompute": false,
+      "status": "oom",
+      "exit_code": 1
+    },
+    "micro8-recompute-on": {
+      "micro_batch": 8,
+      "recompute": true,
+      "status": "timeout",
+      "exit_code": 124
+    }
+  },
+  "same_micro_batch_effects": [
+    {
+      "from": "micro1-recompute-off",
+      "to": "micro1-recompute-on",
+      "throughput_gain_pct": -8.239979691375876,
+      "mfu_gain_percentage_points": -1.998934751548358,
+      "allocated_change_gib": -8.94482421875,
+      "max_measured_loss_abs_difference": 0.0
+    },
+    {
+      "from": "micro2-recompute-off",
+      "to": "micro2-recompute-on",
+      "throughput_gain_pct": -8.829066920095752,
+      "mfu_gain_percentage_points": -2.169858248679379,
+      "allocated_change_gib": -17.88134765625,
+      "max_measured_loss_abs_difference": 0.0
+    }
+  ],
+  "fastest_observed": {
+    "off": "micro2-recompute-off",
+    "on": "micro2-recompute-on"
+  },
+  "fastest_with_vs_without_recompute": {
+    "from": "micro2-recompute-off",
+    "to": "micro2-recompute-on",
+    "throughput_gain_pct": -8.829066920095752,
+    "mfu_gain_percentage_points": -2.169858248679379,
+    "allocated_change_gib": -17.88134765625,
+    "max_measured_loss_abs_difference": 0.0
+  }
+}
